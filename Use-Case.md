@@ -1,4 +1,4 @@
-[Project Use Case & Diagram](https://github.com/TahminaTania/CSE327/blob/master/Project%20use%20case.docx) <br/><br/>
+[Project Use Case & Diagram Download](https://github.com/TahminaTania/CSE327/blob/master/Project%20use%20case.docx) <br/><br/>
 
 
 * **Use Case Name:** Search Availability <br/>
