@@ -132,7 +132,7 @@ Post-condition:
                        2. User also receives a link directed to webpage.   
      
 
-![Use case diagram](https://ibb.co/TRN3R7Q)
+![](https://github.com/TahminaTania/CSE327/blob/master/use-case-diagram.png)
 
  
 
