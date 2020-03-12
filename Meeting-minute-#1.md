@@ -1,4 +1,4 @@
-[Meeting minute #1](https://github.com/TahminaTania/CSE327/blob/master/CSE327_Meeting_Minutes_%231.docx)<br/>
+[Meeting minute #1 Download](https://github.com/TahminaTania/CSE327/blob/master/CSE327_Meeting_Minutes_%231.docx)<br/>
  
 Date/Location: 11-03-2020, SLACK <br/>
 Attendees: Deponker Sarker (DS), Tahmina Tania (TT), Muhaiminul Efti (ME)<br/>
