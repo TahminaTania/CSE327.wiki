@@ -29,13 +29,51 @@ Online book system is web based application, therefore the system is for all pla
 # Utilities <br/>
 
 <dl><dd>
-Unregistered Users: They can search but cannot download the books.
+<b>Unregistered Users</b>: They can search but cannot download the books.
 <dd/><dl/>
 
 <dl><dd>  
-Registered Users: Students will register themselves through email and password. Only registered   users can search and download books from the system.
+<b>Registered Users </b>: Students will register themselves through email and password. Only registered   users can search and download books from the system.
 <dd/><dl/>
 
 <dl><dd>
-Admin: Admin can track user activities, send email to all registered user and add or delete or update the database records.
+<b>Admin </b>: Admin can track user activities, send email to all registered user and add or delete or update the database records.
 <dd/><dl/>
+
+
+# Features: Work & Description
+
+<dl><dd>
+<b>Landing Page </b>: This is visible to anyone. This page may contain a search bar, pop-up window for AI assistant and login/signup option.
+<dd/><dl/>
+
+<br/>
+
+<dl><dd>
+<b>Login/Signup </b>: This will let anyone to register themselves by providing a valid email and password assuming they are new to the system. Existing user can login through login option. In case of forgetting password or email; user have to register again as a new user. This version of online book system doesn't provide any option to recover user account if user forgets his account details.
+<dd/><dl/>
+
+<br/>
+
+<dl><dd>
+<b>AI Assistant </b>: When anyone navigates to online book system will encounter this feature. This is basically a pop-up window where anyone chat with a bot. This version of online book system provides only basic and limited range of conversations between a user and bot. 
+<dd/><dl/>
+
+<br/>
+
+<dl><dd>
+<b>Admin Panel </b>: This project uses Django framework which provides a built-in admin panel hereby reducing workload of group members. Admin can access user details from here. Admin will also be able to add/delete/update any records on database from here.
+<dd/><dl/>
+
+
+# Description of project work
+
+&nbsp;&nbsp;&nbsp;&nbsp;              **Design:** <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-1:</i> Software requirement specification (SRS) was prepared by brainstorming among the group members. <br/>  
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-2:</i> Use case & Use case diagram was prepared by each members. Each members had to prepare 2 use cases and their diagram 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; excluding login/logout.
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-3:</i> Two consecutive meeting took place for determining Framework, Programming language and division of work of ER Diagram, 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Database Schema & User Interface. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Download ER Diagram](https://github.com/TahminaTania/CSE327/blob/master/ER%20diagram.pdf)
