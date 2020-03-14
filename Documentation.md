@@ -75,6 +75,7 @@ Online book system is web based application, therefore the system is for all pla
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-2:</i> Use case & Use case diagram was prepared by each members. Each members had to 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; prepare 2 use cases and their diagram excluding login/logout.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-3:</i> Two consecutive meeting took place for determining Framework, Programming language and division of work of ER Diagram, 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Database Schema & User Interface. <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-3:</i> Two consecutive meeting took place for determining Framework, Programming language 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; and division of work of ER Diagram, Database Schema & User Interface. <br/>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Download ER Diagram](https://github.com/TahminaTania/CSE327/blob/master/ER%20diagram.pdf)
