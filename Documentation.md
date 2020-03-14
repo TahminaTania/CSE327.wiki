@@ -69,7 +69,8 @@ Online book system is web based application, therefore the system is for all pla
 # Description of project work
 
 &nbsp;&nbsp;&nbsp;&nbsp;              **Design:** <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-1:</i> Software requirement specification (SRS) was prepared by brainstorming among the group members. <br/>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-1:</i> Software requirement specification (SRS) was prepared by brainstorming among the group 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; members. <br/>  
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <i>Step-2:</i> Use case & Use case diagram was prepared by each members. Each members had to prepare 2 use cases and their diagram 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; excluding login/logout.
